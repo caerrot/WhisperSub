@@ -6,7 +6,7 @@
 
 ## 받기
 
-[Releases](https://github.com/caerrot/WhisperSub-app/releases)에서 최신 버전의 APK를 받아 설치하세요. 설치 방법은 릴리즈 글에 있습니다. 소스 코드는 공개하지 않습니다.
+[Releases](https://github.com/caerrot/WhisperSub/releases)에서 최신 버전의 APK를 받아 설치하세요. 설치 방법은 릴리즈 글에 있습니다. 소스 코드는 공개하지 않습니다.
 
 ## 준비물
 

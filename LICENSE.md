@@ -1,4 +1,4 @@
-Required Notice: Copyright 2026 caerrot (https://github.com/caerrot/WhisperSub-app)
+Required Notice: Copyright 2026 caerrot (https://github.com/caerrot/WhisperSub)
 
 # PolyForm Noncommercial License 1.0.0
 
